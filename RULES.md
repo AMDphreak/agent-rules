@@ -9,8 +9,8 @@
 - MEMORIES: `$CODE_ROOT/MEMORIES.md` (sys-wide, machine-local — not per repo)
 
 ## Core
-- Plain language: keep explanations easy to read.
-- **File names in chat:** when you mention a file you are working on or the user asked about, write the **file name** as a markdown link to the workspace-relative path (forward slashes) so a click opens it in the editor. Do not use `file://` or Windows backslashes in chat links.
+- **File names in chat:** when you mention a file you are working on, just edited, or that the user asked about, load skill `chat-file-links` (`dev-centr/agent-rules`).
+- **Harness skills:** some harnesses have no rules support. Assume a harness worth using auto-inserts skills from context. If this harness does not do that, say so in the chat, explain that org and user skills will not load by themselves, and suggest using a harness that supports contextual skills.
 - Gitignore: allow-list (`*` then `!path`); update when adding files. Do **not** allow-list `MEMORIES.md` (keep it ignored).
 - **Sync with remote before multi-file work:** in each affected git repo, `git fetch` and check `git status -sb` for `behind`. If the branch tracks a remote and is behind, pull/rebase (or merge) **before** coding. Do not invent a large change set against a stale local HEAD.
 - **End of agent run:** if the run changed files, compose logical commits and push before the final reply (skill `push-code`; detail `general/end-of-run.md`). Skip only if the user said not to commit/push. In multitask / multi-subagent waves: workers **commit only**; parent pushes once after the wave (`general/parallel-git-closeout.md`) — omit push auth from worker briefs.
@@ -48,10 +48,9 @@
 - Issues: file for bugs, blockers, and external coordination — not routine owned-repo work (skill `owned-changelog`). When filing: skills `issue-reports` + `issues-repo-record` (when `ISSUES_REPO` set; always push); never chat-only.
 
 ## Docs
-- Structure: Diátaxis (tutorials, how-to, explanation, reference).
-- Format: AsciiDoc by default; retain Markdown on upstream forks; keep/add Markdown when a package registry only parses Markdown.
+- **Docs template (not personal law):** Diátaxis, AsciiDoc, page audience, news vs blog, and titles are an org choice. Suggested default: `templates/docs-default.md` in `dev-centr/agent-rules` (https://github.com/dev-centr/agent-rules/blob/main/templates/docs-default.md). Initializing an org asks once which template to use (skill `bootstrap-org`) and writes that pointer into the org's committed `{org}/agent-rules` overlay and `{org}/.github/AGENT-RULES.md`. Later sessions read the pointer and do not ask again. When you apply the template, or when a user asks what the org's docs rules are, link the template file (workspace-relative markdown link; skill `chat-file-links`).
 - **Illustrations:** new/updated teaching pages need at least one figure (diagram, screenshot, mockup, or source still) unless pure tabular reference or a thin changelog stub. Detail: `general/documentation.md`.
-- Titles: follow site `STYLE.adoc` / `AGENTS.md` (not MEMORIES). **News = outward**; **blog = inward**. First-party news omits org; action essays pass implied [On]; prefer `X as Y` / *when* / disproof / questions; attach floating modifiers to an object; Antora topics = concept names. Philosophy: `Titles as orientation` (HCI Nerdz + ryanjohnson.dev). Cursor rules = `.cursor/rules/*.mdc` dir; this file stays the paste preamble.
+- In-repo IDE rules follow `IDE_PROJECT_RULES` in `$HARNESS`. Cursor rules = `.cursor/rules/*.mdc` dir; this file stays the paste preamble.
 - Project facts for agents: `AGENTS.md` + README/docs. Do not commit per-repo `MEMORIES.md`.
 - On demand (do not inline): team skills in `dev-centr/agent-rules/skills/` — `antora-org-site`, `public-readme`, `ship-app`, `draft-pr`, `issue-reports`, `issues-repo-record`, `writing-news`, `writing-blog`, and `skills/CATALOG.md`. Personal-only: `talk-normal`.
 

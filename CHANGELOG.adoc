@@ -4,6 +4,11 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-11-20 — Docs template and chat file links
+
+* Personal paste `RULES.md` no longer states plain language, Diátaxis, or AsciiDoc as always-on law. File names in chat load skill `chat-file-links`. New orgs take the suggested default docs template through `bootstrap-org`.
+* See link:changelog-details/2026-11-20%20-%20docs-template-and-chat-file-links.adoc[Detailed changelog].
+
 == 2026-11-08 — Cursor Composer agent routing
 
 * Personal Cursor harness: Composer coordinator + Grok escalation + recursive Task subagent chaining (`general/cursor-composer-agent-routing.md`, local `.mdc`).

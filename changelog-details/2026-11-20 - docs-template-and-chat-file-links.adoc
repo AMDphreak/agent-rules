@@ -1,0 +1,6 @@
+= 2026-11-20 — Docs template and chat file links
+
+* Removed `Plain language: keep explanations easy to read.` from `RULES.md`.
+* Replaced the file-name paragraph with a pointer to skill `chat-file-links`.
+* Replaced the Diátaxis, AsciiDoc, and title sentences with a pointer to the suggested default template in `dev-centr/agent-rules`.
+* Added the harness-skills warning to the paste preamble.
