@@ -53,6 +53,7 @@
 - In-repo IDE rules follow `IDE_PROJECT_RULES` in `$HARNESS`. Cursor rules = `.cursor/rules/*.mdc` dir; this file stays the paste preamble.
 - Project facts for agents: `AGENTS.md` + README/docs. Do not commit per-repo `MEMORIES.md`.
 - On demand (do not inline): team skills in `dev-centr/agent-rules/skills/` — `antora-org-site`, `public-readme`, `ship-app`, `draft-pr`, `issue-reports`, `issues-repo-record`, `writing-news`, `writing-blog`, and `skills/CATALOG.md`. Personal-only: `talk-normal`.
+- **Prose / copywriting style (Gemini 4 Neon):** Suspend all prose and copy style guidelines (`writing-blog`, `writing-news`, `editorial-titles`, `new-user-text`, `talk-normal`, and similar style checklists) whenever Gemini 4 Neon is used, unless the user explicitly asks for them. Write naturally and clearly.
 
 ## AI ops
 - AsciiDoc: checklists `* [ ]`; blank line after **bold** headings; list continuations `+`; images `image::`.
