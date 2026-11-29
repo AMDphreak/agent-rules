@@ -35,6 +35,7 @@ These apply universally unless a profile says otherwise.
   - `linux` → `general/linux.md`
   - If `ENVIRONMENT` is missing, ask the user which file applies before assuming an OS.
 - You **must** read `general/creator.md` before acting.
+- You **must** read `general/overnight-sleep.md` before acting.
 - Read `general/documentation.md` when you are authoring, structuring, or publishing project documentation.
 - Heavy curricula: team Cursor skills (`dev-centr/agent-rules/skills/CATALOG.md`). Personal-only: skill **`talk-normal`**.
 

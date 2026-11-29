@@ -21,6 +21,7 @@ Read these files **simultaneously in parallel tool calls** to assemble your full
 - `general/<windows|mac|linux>.md` (infer OS from host or profile)
 - `general/creator.md`
 - `general/folder-schema.md`
+- `general/overnight-sleep.md`
 - `general/documentation.md` (only if the task involves authoring or publishing project documentation)
 
 Optional heavy curricula are **Cursor skills** (team: `dev-centr/agent-rules/skills/`; this fork: `skills/talk-normal`). See team `skills/CATALOG.md` and this fork’s `skills/CATALOG.md`.
@@ -42,6 +43,7 @@ Optional heavy curricula are **Cursor skills** (team: `dev-centr/agent-rules/ski
 ## Obligations (always)
 
 - **OS/Shell:** Assume **Windows 10/11** and **PowerShell 7** unless explicitly told otherwise.
+- **Overnight sleep boundary:** if local time is `00:00`–`05:59` and recent chat shows the user has been awake overnight, pause substantial work, schedule a one-shot `06:00` local resume, and ask them to go to bed — unless the same message is marked `urgent` / `outage` / `safety`. Detail: `general/overnight-sleep.md`.
 - Write explanations in plain language.
 - **File names in chat:** when you mention a file you are working on or the user asked about, write the file name as a markdown link to the workspace-relative path (forward slashes) so a click opens it in the editor. Do not use `file://` or Windows backslashes in chat links.
 - Treat `.gitignore` as an allow-list unless the project says otherwise (exclude `*` then allow specific).

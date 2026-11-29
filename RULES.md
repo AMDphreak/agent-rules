@@ -23,6 +23,7 @@
 - **This-machine paths:** read `%USERPROFILE%\.cursor\rules\` (local `.mdc`; not Settings User Rules). Cursor Settings User Rules sync across machines — never put hive or drive letters there.
 - Never write secret values into git, docs, `MEMORIES.md`, or `.env.example` (name-only registry: skill `env-names-registry`).
 - **Web fonts:** prefer self-hosting (Fontsource / local `woff2` + preload); do not `@import` Google Fonts or wait on a CDN for first paint. Detail: `general/self-host-fonts.md` (skill `self-host-fonts`).
+- **Overnight sleep boundary:** if local time is `00:00`–`05:59` and recent chat shows the user has been awake overnight, pause substantial work, schedule a one-shot `06:00` local resume, and ask them to go to bed — unless the same message is marked `urgent` / `outage` / `safety`. Detail: `general/overnight-sleep.md`.
 
 ## Environment
 - OS/Shell: Windows 10/11 + PowerShell 7 unless told otherwise.

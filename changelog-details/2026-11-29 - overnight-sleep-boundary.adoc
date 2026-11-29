@@ -1,0 +1,7 @@
+= 2026-11-29 — Overnight sleep boundary
+
+* Added `general/overnight-sleep.md` — harness-neutral overnight sleep boundary (adapted from the Antigravity local always-on rule).
+* Added a `RULES.md` Core one-liner and `MAIN.md` always-read / obligation pointers.
+* Added always-on Cursor rule `.cursor/rules/overnight-sleep.mdc`.
+
+If local time is `00:00`–`05:59` and recent chat history shows overnight activity (at least one user message during `00:00`–`05:59`, plus a message after `23:00` the previous day or a fallback of 2+ user messages in the last ~8 hours), agents refuse substantial work, schedule a one-shot `06:00` local resume with the harness timer/routine/schedule tool, include a `Queued request summary (for 06:00 resume)`, and encourage the user to go to bed. Override: `urgent` / `outage` / `safety` in the same message.
