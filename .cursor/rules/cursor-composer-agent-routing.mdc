@@ -5,22 +5,28 @@ alwaysApply: true
 
 # Cursor Composer agent routing
 
-**Scope:** This machine's Cursor harness with Composer as coordinator. Full detail: `general/cursor-composer-agent-routing.md` under your personal `agent-rules` fork — not for non-Cursor agents.
-
-Do not run everything on Grok 4.6/4.7; that burns quota and hurts diff discipline.
+**Scope:** This machine's Cursor harness with Composer as coordinator. Full detail: `general/cursor-composer-agent-routing.md` under your personal `agent-rules` fork — not for non-Cursor agents. Cursor CLI delegation: `general/cursor-cli-delegation.md`.
 
 ## Composer 2.5 Fast (`composer-2.5-fast`)
 
-Default for implementation, refactors, scaffolding, and **coordinator** chats (org inboxes, JobTangent, etc.).
+Default for implementation, refactors, scaffolding, **coordinator** chats, and **long menial tasks** (including Cursor CLI delegation). `composer-2.5` is also listed; Fast remains the default.
+
+## Grok 4.7 Medium (`grok-4.7-medium`)
+
+When edits need any intelligence — Composer sometimes gets confused. Use this for those jobs, including Cursor CLI delegation.
 
 ## Grok 4.6 (`cursor-grok-4.6-high`)
 
-Plans, architecture sanity checks, review — when Composer needs a reasoning pass without 4.7 cost.
+Plans, architecture sanity checks, review — a reasoning pass that is not the implementer.
 
-## Grok 4.7 (`grok-4.7-high`)
+## Grok 4.7 High (`grok-4.7-high`)
 
-Hard debugging, provider/policy research, large handoff summaries — not routine file writes.
+Hard debugging, provider/policy research, large handoff summaries — not the default for menial work or ordinary intelligent edits.
+
+## Local-first
+
+Edit existing local checkouts. Do not spawn a cloud worker or start a PR loop for docs or metadata unless the user asks. Always-push repos (owned `agent-rules`) are still committed and pushed after those local edits.
 
 ## Subagent chaining (recursive)
 
-Every agent layer should: (1) size the job, (2) execute locally when narrow, (3) delegate when deep or sprawling, (4) **pass this same rule** to children. Pick Task `model` per sections above; use `explore` for search. Cloud workers only when the user asks.
+Every agent layer should: (1) size the job, (2) execute locally when narrow, (3) delegate when deep or sprawling, (4) **pass this same rule** to children. Pick Task `model` per sections above; use `explore` for search.

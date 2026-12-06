@@ -4,6 +4,11 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-12-06 — Cursor CLI delegation and personal policies
+
+* Personal rule: delegate long, menial tasks to the Cursor CLI on desktop PC `I_am_devloper` with Composer 2.5 Fast (`composer-2.5-fast`); use Grok 4.7 Medium (`grok-4.7-medium`) when the edits need intelligence (`general/cursor-cli-delegation.md`). `general/personal-policies.md` records fork naming, local-first edits (without overriding always-push), desktop-only projects, and domain-bot ownership, and points at the org-umbrella roster in `dev-centr/agent-rules`. Cursor Composer routing is updated to match.
+* See link:changelog-details/2026-12-06%20-%20cursor-cli-delegation-and-personal-policies.adoc[Detailed changelog].
+
 == 2026-11-29 — Overnight sleep boundary
 
 * Portable always-on rule: pause substantial work between `00:00` and `05:59` when recent chat shows overnight activity; schedule a one-shot `06:00` local resume unless the request is marked `urgent` / `outage` / `safety` (`general/overnight-sleep.md`; `RULES.md` Core one-liner).

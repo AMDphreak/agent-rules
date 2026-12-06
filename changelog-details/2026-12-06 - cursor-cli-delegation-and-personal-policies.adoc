@@ -1,0 +1,8 @@
+= 2026-12-06 - Cursor CLI delegation and personal policies
+
+* Added `general/cursor-cli-delegation.md` (adopted 2026-12-05, revised 2026-12-06): for long, menial tasks, delegate to the Cursor CLI on desktop PC `I_am_devloper`. Default model is Composer 2.5 Fast (`composer-2.5-fast`). Use Grok 4.7 Medium (`grok-4.7-medium`) when the edits need any intelligence. Names the house driver `skills/model-style-profiles/cursor-agent.ps1` (in `dev-centr/agent-rules`) and slugs verified with `--list-models` on 2026-12-06. Scoped to Ryan's work, including the org-umbrella.
+* Added `general/personal-policies.md`: fork repos need no `-fork` suffix; edit existing local checkouts before cloud agents or PR loops (without overriding always-push close-out); desktop-only project list; domain-bot ownership roster. Both rosters are marked as changing. The file points at `dev-centr/agent-rules` `general/org-umbrella.md` for the owned-orgs list; this overlay is not the org-umbrella.
+* Updated `general/cursor-composer-agent-routing.md` and `.cursor/rules/cursor-composer-agent-routing.mdc` to match: Composer Fast is the menial default; Grok 4.7 Medium is the intelligence tier; local-first edits replace "spawn a cloud worker for repo edits."
+* Added `RULES.md` and `MAIN.md` one-liners and desktop/laptop overlay bullets.
+
+Shim-folder CLI registration, the AgentWorkspace scratch layout, changelog-in-Antora, Rundock, and DevCentr project management stay in `dev-centr/agent-rules`.
