@@ -4,6 +4,10 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-12-09 — Wabi-Sabi UI principle (personal A/B benchmark)
+
+* Added personal-only rule and skill `wabi-sabi-ui` (`general/wabi-sabi-ui.md`, `skills/wabi-sabi-ui/SKILL.md`, `CATALOG.md`, `RULES.md`) suggesting restrained asymmetric imperfections when uniform UI regularity flattens distinct semantic roles, framed for personal A/B benchmarking.
+
 == 2026-12-06 — Cursor CLI delegation and personal policies
 
 * Personal rule: delegate long, menial tasks to the Cursor CLI on desktop PC `I_am_devloper` with Composer 2.5 Fast (`composer-2.5-fast`); use Grok 4.7 Medium (`grok-4.7-medium`) when the edits need intelligence (`general/cursor-cli-delegation.md`). `general/personal-policies.md` records fork naming, local-first edits (without overriding always-push), desktop-only projects, and domain-bot ownership, and points at the org-umbrella roster in `dev-centr/agent-rules`. Cursor Composer routing is updated to match.
