@@ -47,6 +47,16 @@ Ryan runs separate domain assistant bots. Route continued work to the owner inst
 | Docs person | DevCentr docs hub UX |
 | Grok Rules | agent-rules skill library |
 
+## Style-enforcement sweep (2026-12-12)
+
+On 2026-12-12, Ryan's owned orgs and AMDphreak's non-fork repos were swept for automated code-style enforcement (the shared rule is `dev-centr/agent-rules` `general/no-style-enforcement.md`). The only enforced check found was `cargo fmt -- --check` in `antora-supplemental/dprint-plugin-asciidoc`. It was removed on the local branch `agent/disable-style-enforcement` in that repo, which has not been pushed.
+
+Known leftovers Ryan has not decided on:
+
+- `editor.formatOnSave` in committed `.vscode/settings.json` files, for example `AMDphreak/bigrpic.com`, `FoodTruckNerdz/docs`, `FoodTruckNerdz/food-truck-api`, `dev-centr/docs`, `dev-centr/vibrato`, `dev-centr/templates`, and `dev-centr/msi-generator`.
+- `format:check` package scripts (`dprint check`) that no CI job or hook calls, in `HCI-Nerdz/docs`, `Desktop-Tooling/docs`, `Desktop-Tooling/Desktop-Tooling.github.io`, `FreeCLI/docs`, and `antora-supplemental/antora-ai-help-extension`.
+- `dev-centr/antora`'s GitLab CI, which runs Biome formatting (`npm run tidy`) and fails on any diff. It looks like upstream Antora's code, so it was left alone.
+
 ## Already covered in the generic layer (do not duplicate here)
 
 - Shared shim folder for registering CLIs on Windows instead of mutating `PATH`: `dev-centr/agent-rules` `user.md` (CLI shims), skill `cli-shims`, `general/cli-shims.md`. This machine's shim layout is recorded in `$CODE_ROOT/harness.md`.
