@@ -5,7 +5,7 @@
 
 .DESCRIPTION
   Tokenless. Copy to $env:USERPROFILE\unlock_bitwarden_gui.ps1 (or invoke from
-  this skill path). Uses OpenShellOrg terminal-gui-prompts WinForms patterns
+  this skill path). Uses FreeCLI terminal-gui-prompts WinForms patterns
   when available; falls back to Get-Credential or Read-Host -AsSecureString.
 
   AI agents: dot-source, then use bw without printing BW_SESSION.
@@ -38,7 +38,7 @@ function Ensure-BwOnPath {
     }
 }
 
-function Get-OpenShellInputDialogScript {
+function Get-FreeCliInputDialogScript {
     $roots = @(
         $env:CODE_ROOT,
         $env:code,
@@ -46,7 +46,8 @@ function Get-OpenShellInputDialogScript {
     ) | Where-Object { -not [string]::IsNullOrWhiteSpace($_) } | Select-Object -Unique
 
     foreach ($root in $roots) {
-        $candidate = Join-Path $root 'github.com/openshellorg/terminal-gui-prompts/scripts/Show-InputDialog.ps1'
+        $candidate = Join-Path $root 'github.com/freecli/terminal-gui-prompts/scripts/Show-InputDialog.ps1'
+        if (-not (Test-Path -LiteralPath $candidate)) { $candidate = Join-Path $root 'github.com/openshellorg/terminal-gui-prompts/scripts/Show-InputDialog.ps1' }  # legacy org name
         if (Test-Path -LiteralPath $candidate) { return $candidate }
     }
     return $null

@@ -4,6 +4,10 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-12-14 — OpenShell name retired (personal overlay)
+
+* The OpenShell name is retired; the org is FreeCLI. `general/personal-policies.md` and the `bitwarden-unlock` scripts now say FreeCLI. The unlock script probes `github.com/freecli/terminal-gui-prompts` first and falls back to the old `openshellorg` path. The shared skill rename (`openshell-cli` to `freecli-cli`) lives in `dev-centr/agent-rules`; this overlay had no references to it.
+
 == 2026-12-12 — Style-enforcement sweep (personal record)
 
 * `general/personal-policies.md` records that Ryan's owned orgs and AMDphreak's non-fork repos were swept for style enforcement on 2026-12-12, and lists the leftovers still waiting on Ryan's decision. This personal fact was moved out of the shared `dev-centr/agent-rules` rule.

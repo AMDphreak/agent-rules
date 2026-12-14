@@ -4,7 +4,7 @@
   Native Windows password dialog (masked input).
 
 .DESCRIPTION
-  OpenShellOrg-style GUI prompt with PasswordChar masking. Use for bw unlock
+  FreeCLI-style GUI prompt with PasswordChar masking. Use for bw unlock
   when a non-interactive terminal needs a modal master-password prompt.
 
   Never Write-Output the password; return via SecureString only when dot-sourced.

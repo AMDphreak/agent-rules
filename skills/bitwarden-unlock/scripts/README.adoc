@@ -43,12 +43,12 @@ Storage:
 * User-level `BW_SESSION` environment variable
 * DPAPI file `%USERPROFILE%\.bw-session.dpapi` (CurrentUser scope)
 
-== GUI unlock (OpenShellOrg + fallbacks)
+== GUI unlock (FreeCLI + fallbacks)
 
 `unlock_bitwarden_gui.ps1` uses:
 
-1. `Show-PasswordDialog.ps1` — masked WinForms dialog (OpenShellOrg-style; lives in this folder)
-2. OpenShellOrg `terminal-gui-prompts` `Show-InputDialog.ps1` path probe (for future 2FA text prompts)
+1. `Show-PasswordDialog.ps1` — masked WinForms dialog (FreeCLI-style; lives in this folder)
+2. FreeCLI `terminal-gui-prompts` `Show-InputDialog.ps1` path probe (for future 2FA text prompts)
 3. `Get-Credential` — native Windows secure prompt
 4. `Read-Host -AsSecureString` — last resort
 

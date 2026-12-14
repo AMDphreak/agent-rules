@@ -38,7 +38,7 @@ Ryan runs separate domain assistant bots. Route continued work to the owner inst
 | Antora | Antora extension registry, chassis, UiBus, and related threads |
 | D Lang | dlang-supplemental libraries, for example shell-colorizer, dew/dui, tgc |
 | DevCentr Command Center | The Command Center app and its essay |
-| OpenShellOrg / FreeCLI | Org tasks, docs deployment (docs.opensh.org), and bash/zsh shell companion work |
+| FreeCLI (formerly OpenShellOrg) | Org tasks, docs deployment (docs.freecli.org), and bash/zsh shell companion work |
 | Rundock | Rundock |
 | HCI Nerdz | hci-nerdz |
 | FTN Site | ftn-site |
