@@ -4,6 +4,10 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-12-15 — Org-umbrella Ibex installers, WinGet <-> Homebrew auto-pairing, and TickTick Notes
+
+* Updated `RULES.md` and `general/personal-policies.md` to scope **Ibex** (`dev-centr/ibex-install-builder`, `installer.kdl`) app installers to Ryan's owned **org-umbrella** (`general/org-umbrella.md`), wire **WinGet** (CI + initial `microsoft/winget-pkgs` PR via `gh`) and **Homebrew** together automatically for shippable apps/CLIs (with nuanced library packaging rules), and store long-form reference content in TickTick `kind: "NOTE"` lists.
+
 == 2026-12-14 — OpenShell name retired (personal overlay)
 
 * The OpenShell name is retired; the org is FreeCLI. `general/personal-policies.md` and the `bitwarden-unlock` scripts now say FreeCLI. The unlock script probes `github.com/freecli/terminal-gui-prompts` first and falls back to the old `openshellorg` path. The shared skill rename (`openshell-cli` to `freecli-cli`) lives in `dev-centr/agent-rules`; this overlay had no references to it.

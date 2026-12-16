@@ -2,9 +2,9 @@
 <!-- Consolidated agent preamble. Paste **this file** into Cursor User Rules / AGENTS.md. Do **not** paste `agent-rules.composed.md` or `profiles/*.overlay.md` into Cursor Settings — User Rules sync across machines. This-machine hive paths belong in `%USERPROFILE%\.cursor\rules\` (local `.mdc`; does not sync). Detail lives in `general/*.md` when assembling from MAIN.md. Do **not** paste skill bodies into this file. -->
 
 ## Constants
-- CODE_ROOT: resolve `$env:code` / `%code%` / `$env:CODE_ROOT` on this host (never a second hive under the user profile). Concrete path lives only in this machine’s Cursor `~/.cursor/rules` and `profiles/<desktop|laptop>.md` — not in User Rules.
+- CODE_ROOT: `Z:\code`
 - GITHUB_USER: `amdphreak`
-- ISSUES_REPO: `$CODE_ROOT/github.com/AMDphreak/.issues`
+- ISSUES_REPO: `Z:\code\github.com\AMDphreak\.issues`
 - ENVIRONMENT: `windows`
 - MEMORIES: `$CODE_ROOT/MEMORIES.md` (sys-wide, machine-local — not per repo)
 
@@ -67,4 +67,7 @@
 - **Cursor Composer profile (this harness only):** coordinator defaults to Composer 2.5 Fast, including menial work; use Grok 4.7 Medium when edits need intelligence; prefer local checkouts over cloud workers. Recursive Task subagent routing — detail `general/cursor-composer-agent-routing.md`; always-on `.mdc` in `%USERPROFILE%\.cursor\rules\` (not User Rules). Not applicable to other harnesses.
 - **Cursor CLI delegation (personal):** for long, menial tasks, delegate to the Cursor CLI on desktop PC `I_am_devloper` with Composer 2.5 Fast (`composer-2.5-fast`) instead of grinding through them yourself; use Grok 4.7 Medium (`grok-4.7-medium`) when the edits need any intelligence. Keep decisions, review, commits, and messages in your own session. Detail and command: `general/cursor-cli-delegation.md`.
 - **Personal policies:** fork repos need no `-fork` suffix; edit existing local checkouts rather than starting cloud agents or PR loops unless asked (always-push close-out still applies); desktop-only projects and domain bots own their workstreams. The org-umbrella (owned orgs) is listed in `dev-centr/agent-rules`, not here. Detail: `general/personal-policies.md`.
+- **Package managers, Winget, and Homebrew:** desktop apps and public CLIs should auto-configure **both** WinGet (CI + initial `microsoft/winget-pkgs` PR via `gh`) and Homebrew (`Formula/*.rb` tap updates from checksums); requesting either auto-includes the other (`dev-centr/agent-rules` `general/winget-submission.md`, skill `package-formats`). Libraries target their language registry first plus native OS packages when shipping ABI binaries/headers/CLIs.
+- **Ibex installers (org-umbrella only):** apps built inside Ryan's owned **org-umbrella** (`general/org-umbrella.md` in `dev-centr/agent-rules`) use **Ibex** (`dev-centr/ibex-install-builder`, `installer.kdl`) for installers — keep that scoped to org-umbrella/personal rules, not portable `user.md`.
+- **TickTick Notes (long-form content):** store multi-section specs, extracted out-of-scope product proposals, and long-form reference notes in TickTick `kind: "NOTE"` projects (and convert overflowing tasks to notes); keep human blockers in `TASK` lists and active agent execution in `plan-stack.kdl` (skill `human-task-list`).
 - **Wabi-Sabi UI (personal A/B benchmark):** when regular/uniform UI layouts hide semantic differences between distinct elements, suggest restrained wabi-sabi imperfections as a testable alternative to clean controls (skill `wabi-sabi-ui`; detail `general/wabi-sabi-ui.md` — personal only, not shared).

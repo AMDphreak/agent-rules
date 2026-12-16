@@ -4,6 +4,12 @@ Facts and preferences that belong to Ryan and cannot be generalized into develop
 
 These personal defaults also apply when the work is in the **org-umbrella** (the set of GitHub orgs this hive owns). That list lives in `dev-centr/agent-rules` `general/org-umbrella.md`, not in this overlay. This file is not the org-umbrella.
 
+## Org-umbrella installers, distribution, and TickTick Notes
+
+- **Ibex installers (org-umbrella only):** Applications inside Ryan's owned org-umbrella use **Ibex** (`dev-centr/ibex-install-builder`, `installer.kdl`) to produce native installers — do not export this as a universal mandate in portable `user.md`.
+- **WinGet <-> Homebrew mutual pairing & initial WinGet PR:** Any shippable desktop app or CLI (unless standalone-only/web/internal) configures WinGet CI (`WINGET_TOKEN` + automatic initial `microsoft/winget-pkgs` PR via `gh`) AND Homebrew tap CI together (`dev-centr/agent-rules` `general/winget-submission.md`). Libraries use their ecosystem registry first plus OS packages on Linux/macOS/BSD when shipping headers, shared libraries, or CLI binaries.
+- **TickTick Notes (`kind: "NOTE"`):** Long-form notes, architectural syntheses, and split-out product ideas belong in TickTick `NOTE` lists rather than action checklists.
+
 ## Forks
 
 A fork does not need a `-fork` suffix in its repo name: the owner prefix (for example `AMDphreak/`) already namespaces it. Applies to new forks and renames; do not rename an existing fork just to apply this. Hive folder placement is unchanged (`general/folder-schema.md` in `dev-centr/agent-rules`: `.forks/<repo>`).
