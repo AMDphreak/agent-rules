@@ -61,7 +61,7 @@ Known leftovers Ryan has not decided on:
 
 - `editor.formatOnSave` in committed `.vscode/settings.json` files, for example `AMDphreak/bigrpic.com`, `FoodTruckNerdz/docs`, `FoodTruckNerdz/food-truck-api`, `dev-centr/docs`, `dev-centr/vibrato`, `dev-centr/templates`, and `dev-centr/msi-generator`.
 - `format:check` package scripts (`dprint check`) that no CI job or hook calls, in `HCI-Nerdz/docs`, `Desktop-Tooling/docs`, `Desktop-Tooling/Desktop-Tooling.github.io`, `FreeCLI/docs`, and `antora-supplemental/antora-ai-help-extension`.
-- `dev-centr/antora`'s GitLab CI, which runs Biome formatting (`npm run tidy`) and fails on any diff. It looks like upstream Antora's code, so it was left alone.
+- `gitlab.com/AMDphreak/antora`'s GitLab CI, which runs Biome formatting (`npm run tidy`) and fails on any diff. It looks like upstream Antora's code, so it was left alone.
 
 ## Already covered in the generic layer (do not duplicate here)
 
