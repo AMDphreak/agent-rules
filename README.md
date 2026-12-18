@@ -38,11 +38,11 @@ flowchart TB
 ## Quick start
 
 1. Clone into your code hive, for example `$CODE_ROOT/github.com/<your-username>/.forks/agent-rules` (see `general/folder-schema.md`).
-2. **Supported compose/watch:** install [`dev-centr/rules-manager`](https://github.com/dev-centr/rules-manager). Set `rules_repo_path` to this clone. Hostname → `laptop` / `desktop` lives in rules-manager config. Output: `$CODE_ROOT/agent-rules.composed.md` (never commit).
-3. **Temporary path hack only:** a junction such as `…/AMDphreak/agent-rules` → `.forks/agent-rules` may exist for short paths; do not require it once rules-manager is configured.
+2. **Supported compose/watch:** install [`dev-centr/agent-rules-manager`](https://github.com/dev-centr/agent-rules-manager) (`agent-rules`). Set `rules_repo_path` to this clone. Hostname → `laptop` / `desktop` lives in `rules-manager.config.json`. Output: `$CODE_ROOT/agent-rules.composed.md` (never commit).
+3. **Temporary path hack only:** a junction such as `…/AMDphreak/agent-rules` → `.forks/agent-rules` may exist for short paths; do not require it once `agent-rules-manager` is configured.
 4. Use `profiles/laptop.md` / `profiles/desktop.md` (constants) and `profiles/*.overlay.md` (machine-only bullets). Templates `my-laptop.md` / `my-desktop.md` remain for forks that rename profiles.
-5. **`RULES.md` is written for the agent** and must stay **portable** (no hive/drive letters). Paste **only** `RULES.md` into Cursor **User Rules**. Cursor Settings User Rules **sync across machines**.
-6. **This-machine overlay** (hive path, `CODE_ROOT`, overlay bullets): put in `%USERPROFILE%\.cursor\rules\machine.mdc` (`alwaysApply: true`). That home-dir file is local and does not sync. Do **not** paste `agent-rules.composed.md` or `profiles/*.overlay.md` into User Rules. rules-manager may still fill constants into the local composed file for disk consumers.
+5. **`RULES.md` / `user.md` is written for the agent** and must stay **portable** (no hive/drive letters). Paste **only** `RULES.md` / `user.md` into Cursor **User Rules**. Cursor Settings User Rules **sync across machines**.
+6. **This-machine overlay** (hive path, `CODE_ROOT`, overlay bullets): put in `%USERPROFILE%\.cursor\rules\machine.mdc` (`alwaysApply: true`). That home-dir file is local and does not sync. Do **not** paste `agent-rules.composed.md` or `profiles/*.overlay.md` into User Rules. `agent-rules-manager` may still fill constants into the local composed file for disk consumers.
 
 ### Profile constants (your `profiles/*.md`)
 

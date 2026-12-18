@@ -44,7 +44,8 @@
 ## Creator (owned orgs)
 - Transfers: `gh api`.
 - **Agent rules:** canonical template is `dev-centr/agent-rules`. Each owned org this hive initializes gets `{org}/agent-rules` (pointer README + thin org `AGENTS.md` — **no submodule**; clone/fetch `dev-centr/agent-rules`). House workflow, not a requirement for every GitHub org. `{org}/.github/AGENT-RULES.md` is a pointer only — do not submodule rules into `.github`. Shared changes: PR `dev-centr/agent-rules`; org-only: commit wrapper `AGENTS.md`. Script: `dev-centr/agent-rules/scripts/setup-org-agent-rules-wrapper.ps1`.
-- Config: SDL preferred; else JSON5 (`.json5` over `.json`).
+- **Universal bootstrap & sandbox fallback:** see `dev-centr/agent-rules/INSTALL-AGENT.md` and `agent-rules bootstrap` / `install-prompt` (supports Mode 1 direct host reads, Mode 2 `agent-rules mount`, and Mode 3 `agent-rules bundle -json` / UTCP / Streamable HTTP MCP; extrapolates native filenames and never overwrites user-customized harness rules without inspect/diff/backup).
+- **Config:** KDL preferred for node documents whose reader accepts it (`help.kdl`, `.devcentr.kdl`, `.devcentr/file-ownership.kdl`); SDL when the reader requires SDL; else JSON5 (`.json5` over `.json`). Keep `dub.sdl` untouched for DUB.
 - Changelog: every owned project, functional changes — skill `owned-changelog`.
 - Issues: file for bugs, blockers, and external coordination — not routine owned-repo work (skill `owned-changelog`). When filing: skills `issue-reports` + `issues-repo-record` (when `ISSUES_REPO` set; always push); never chat-only.
 
