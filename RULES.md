@@ -17,7 +17,7 @@
 - **Sync skills/rules on drift:** when discovery install, always-on paste, or `$AGENT_RULES_PATH` SHA drifts from the shared reference (`dev-centr/agent-rules`), run skill `sync-agent-rules` and apply updates (stamp `AGENT_RULES_SYNCED_SHA` + `AGENT_RULES_SYNCED_LABEL` / `skills-set/*` in `$CODE_ROOT/harness.md`).
 - **Hive remotes (prefer hive-watch):** do not `git fetch` the whole hive at chat start. Read **Last checked** in `$CODE_ROOT/machine.md` (hive-watch block) and `$CODE_ROOT/hive-watch.status.json`. If checked within **24h**, trust the status file; pull only repos you will edit that show behind. If stale, run [**hive-watch**](https://github.com/dev-centr/hive-watch) once (skill `hive-watch`). Detail: `general/hive-watch.md` in the agent-rules clone.
 - Python: always `venv`; prefer `uv` over `pip`; install `uv` in scripts if missing.
-- Build failures: fix project code over downgrading deps; missing icon → stop loop, placeholder or ask.
+- Build failures: fix project code over downgrading deps. App icons: follow the shared app-icon rule (`dev-centr/agent-rules` `general/app-icon.md`, skill `app-icon`).
 - Task lists in files: mark done with checkmark emojis.
 - Changelogs: match the repo’s existing style; owned-project layout is skill `owned-changelog`.
 - **This-machine paths:** read `%USERPROFILE%\.cursor\rules\` (local `.mdc`; not Settings User Rules). Cursor Settings User Rules sync across machines — never put hive or drive letters there.

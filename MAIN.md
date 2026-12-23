@@ -49,7 +49,7 @@ Optional heavy curricula are **Cursor skills** (team: `dev-centr/agent-rules/ski
 - Treat `.gitignore` as an allow-list unless the project says otherwise (exclude `*` then allow specific).
 - **Sync with remote before multi-file work:** in each affected git repo, `git fetch` and check `git status -sb` for `behind`. If the branch tracks a remote and is behind, pull/rebase (or merge) **before** coding. Do not invent a large change set against a stale local HEAD.
 - For Python, use a `venv`; prefer `uv` over `pip`; install `uv` in scripts if missing.
-- When builds fail, prefer fixing outdated project code over downgrading dependencies. If failure is due to a missing icon, stop the rebuild loop; use a placeholder or ask the user.
+- When builds fail, prefer fixing outdated project code over downgrading dependencies. App icons: follow the shared app-icon rule (`dev-centr/agent-rules` `general/app-icon.md`, skill `app-icon`).
 - For dependencies whose APIs are stale in memory, use Context7 MCP when available; if not, direct the user to <https://context7.com/>
 - **Cursor CLI delegation (personal):** for long, menial tasks, delegate to the Cursor CLI on desktop PC `I_am_devloper` with Composer 2.5 Fast (`composer-2.5-fast`); use Grok 4.7 Medium (`grok-4.7-medium`) when the edits need any intelligence. Detail: `general/cursor-cli-delegation.md`.
 - **Personal policies:** fork names need no `-fork` suffix; edit existing local checkouts before using cloud agents or PR loops (always-push close-out still applies); desktop-only projects; domain bots own their workstreams. Org-umbrella roster is in `dev-centr/agent-rules`. Detail: `general/personal-policies.md`.
