@@ -4,6 +4,10 @@ Personal fork of link:https://github.com/dev-centr/agent-rules[`dev-centr/agent-
 Backfilled from observed file content across commits (not only subjects).
 Detail pages under `changelog-details/`.
 
+== 2026-12-25 — Hive root env is CODE_ROOT only
+
+* `RULES.md`, `MAIN.md`, and the Bitwarden unlock script now resolve the hive from `CODE_ROOT` only. The Windows User env alias `code` is no longer documented or probed.
+
 == 2026-12-22 — App icons defer to the shared app-icon rule
 
 * Replaced the old personal wording in `RULES.md`, `MAIN.md` and `general/global.md` (missing icon: stop the build loop, use a placeholder, import from a free icon library, or ask the user) with a pointer to the shared app-icon rule (`dev-centr/agent-rules` `general/app-icon.md`, skill `app-icon`), which requires designing the icon up front and wiring it into every surface.

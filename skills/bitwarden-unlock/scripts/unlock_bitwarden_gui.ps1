@@ -41,7 +41,6 @@ function Ensure-BwOnPath {
 function Get-FreeCliInputDialogScript {
     $roots = @(
         $env:CODE_ROOT,
-        $env:code,
         'Z:/code'
     ) | Where-Object { -not [string]::IsNullOrWhiteSpace($_) } | Select-Object -Unique
 

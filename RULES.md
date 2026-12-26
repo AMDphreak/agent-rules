@@ -27,7 +27,7 @@
 
 ## Environment
 - OS/Shell: Windows 10/11 + PowerShell 7 unless told otherwise.
-- **Code hive:** Windows User env `%code%` (= `CODE_ROOT`) is the short hive root. Prefer that over `%USERPROFILE%\code` (path length). Resolve `$env:code` / `$env:CODE_ROOT` before inventing paths; never keep a second hive under the user profile.
+- **Code hive:** Windows User env `CODE_ROOT` is the hive root. Prefer that over `%USERPROFILE%\code` (path length). Resolve `$env:CODE_ROOT` before inventing paths; never keep a second hive under the user profile.
 - Path refresh after tool installs:
   ```powershell
   $env:Path = [System.Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [System.Environment]::GetEnvironmentVariable("Path","User")
